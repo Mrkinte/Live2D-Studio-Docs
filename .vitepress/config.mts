@@ -1,16 +1,18 @@
 import { defineConfig } from "vitepress";
 import container from "markdown-it-container";
 
+const base = "/Live2D-Studio-Docs/";
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: "zh-CN",
   title: "Live2D-Studio-Docs",
-  base: "/Live2D-Studio-Docs/",
+  base,
   description: "你的首页，由你定义",
   head: [
     [
       "link",
-      { rel: "icon", type: "image/png", href: "public/images/favicon.png" },
+      { rel: "icon", type: "image/png", href: `${base}images/favicon.png` },
     ],
   ],
   markdown: {
